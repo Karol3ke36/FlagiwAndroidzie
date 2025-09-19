@@ -30,11 +30,11 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void test(View view) {
-        Toast.makeText(this, "Kliknieto Przycisk", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, R.string.zła_odpowiedz, Toast.LENGTH_SHORT).show();
         view.setVisibility(View.INVISIBLE);
         licznikklikniec++;
         if (licznikklikniec == 4){
-            textViewPytanie.setText("Brawo Jetes Debeściak!!!");
+            textViewPytanie.setText(R.string.gratki);
         }
     }
 

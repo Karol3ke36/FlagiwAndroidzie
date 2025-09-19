@@ -2,4 +2,6 @@
 <resources>
     <string name="app_name">Flagiv2</string>
     <string name="pytanie">Wybierz kolor który nie jest w fladze Polski</string>
+    <string name="zła_odpowiedz">Zła odpowiedz</string>
+    <string name="gratki">Brawo Jetes Debeściak!!!</string>
 </resources>
