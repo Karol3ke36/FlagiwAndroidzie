@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Flagiv2</string>
+    <string name="pytanie">Select Colour which aren\'t on Polish Flag</string>
 </resources>
