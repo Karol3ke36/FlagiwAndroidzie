@@ -1,6 +1,8 @@
 package com.example.flagiv2;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,14 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+    }
+
+    public void test(View view) {
+        Toast.makeText(this, "Kliknieto Przycisk", Toast.LENGTH_SHORT).show();
+        view.setVisibility(View.INVISIBLE);
+    }
+
+    public void test1(View view) {
+        Toast.makeText(this, "To ten guzik", Toast.LENGTH_SHORT).show();
     }
 }

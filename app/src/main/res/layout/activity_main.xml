@@ -31,6 +31,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="@color/Red"
+            android:onClick="test1"
         />
 
         <Button
@@ -39,6 +40,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="@color/Purple"
+            android:onClick="test"
             />
 
         <Button
@@ -47,6 +49,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="@color/Green"
+            android:onClick="test"
              />
 
     </LinearLayout>
@@ -61,7 +64,8 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="@color/Yellow"
+            android:backgroundTint="@color/white"
+            android:onClick="test1"
             />
 
         <Button
@@ -70,6 +74,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="@color/black"
+            android:onClick="test"
           />
 
         <Button
@@ -77,7 +82,8 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="@color/white"
+            android:backgroundTint="@color/Yellow"
+            android:onClick="test"
             />
     </LinearLayout>
 
